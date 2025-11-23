@@ -1,0 +1,35 @@
+{
+  "name": "Huỳnh Trọng Nhật",
+  "createdBy": 1,
+  "updatedBy": 1,
+  "displayToUser": true,
+  "province": "Khánh Hòa",
+  "district": "Diên Khánh",
+  "ward": "Diên Bình",
+  "street": "Thôn Hội Phước",
+  "phone": "034366168",
+  "note": "Nothing",
+  "total": 4,
+  "totalSalePrice": 140,
+  "totalOriginalSalePrice": 190,
+  "orderDetails": [
+    {
+      "product": {
+        "id": 1
+      },
+      "count": 1
+    },
+    {
+      "product": {
+        "id": 2
+      },
+      "count": 2
+    },
+    {
+      "product": {
+        "id": 3
+      },
+      "count": 1
+    }
+  ]
+}

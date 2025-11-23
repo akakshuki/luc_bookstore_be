@@ -1,0 +1,37 @@
+package com.bookstore.dto;
+
+import org.springframework.web.multipart.MultipartFile;
+
+public class UploadDTO {
+
+    private String name;
+    private MultipartFile file;
+
+    public UploadDTO() {
+    }
+
+    public UploadDTO(String name) {
+        this.name = name;
+    }
+
+    public UploadDTO(String name, MultipartFile file) {
+        this.name = name;
+        this.file = file;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public MultipartFile getFile() {
+        return file;
+    }
+
+    public void setFile(MultipartFile file) {
+        this.file = file;
+    }
+}
