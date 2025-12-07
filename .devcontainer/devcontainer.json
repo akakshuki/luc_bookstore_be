@@ -1,0 +1,20 @@
+{
+    "name": "Spring Boot & MySQL",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspace",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vscjava.vscode-java-pack",
+                "pivotal.vscode-spring-boot",
+                "pivotal.vscode-boot-dev-pack"
+            ]
+        }
+    },
+    "forwardPorts": [
+        8080
+    ],
+    // "postCreateCommand": "mvn install -DskipTests",
+    "remoteUser": "vscode"
+}

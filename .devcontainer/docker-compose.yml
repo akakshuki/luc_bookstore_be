@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    volumes:
+      - ..:/workspace:cached
+    command: sleep infinity
+    depends_on:
+      - mysql
+  mysql:
+    image: mysql:8.0
+    container_name: bookstore-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: bookdb
+      MYSQL_USER: bookstore
+      MYSQL_PASSWORD: bookstorepassword
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./bookdb.sql:/docker-entrypoint-initdb.d/bookdb.sql
+    restart: unless-stopped
+volumes:
+  mysql_data:
